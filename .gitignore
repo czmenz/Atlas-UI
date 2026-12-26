@@ -1,0 +1,24 @@
+# Ignore everything by default (whitelist only)
+*
+!*/
+
+# Whitelisted root files
+!.gitignore
+!README.md
+
+# Whitelisted directories
+!assets/**
+!Neverlose/**
+
+# Never upload build artifacts inside Neverlose
+Neverlose/build/
+Neverlose/build/**
+Neverlose/.vs/
+Neverlose/.vs/**
+*.user
+*.suo
+*.pdb
+*.obj
+*.tlog
+*.log
+*.dll
